@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keshav Notes – Download</title>
+<link rel="icon" href="imgs/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Sora,system-ui,sans-serif;background:#F8F9FB;color:#0B0B0C;font-size:14px;-webkit-text-size-adjust:100%}
+a{text-decoration:none}
+img{max-width:100%}
+.wrap{max-width:1040px;margin:0 auto;padding-left:16px;padding-right:16px}
+
+.btn,.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;font-size:14px;text-align:center}
+.btn{background:#0B0B0C;color:#fff}
+.btn2{padding:0 18px;border:1px solid #D5D8DE;color:#0B0B0C;background:#fff}
+
+/* header */
+header{padding-top:16px;padding-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px}
+.brand img{width:34px;height:34px;border-radius:10px;display:block}
+header .btn2{min-height:40px}
+
+/* hero */
+.hero{padding-top:20px;padding-bottom:48px;display:flex;flex-wrap:wrap;align-items:center;gap:32px}
+.hero-text{flex:1 1 320px;min-width:0}
+.eyebrow{margin:0 0 12px;font-size:11px;font-weight:600;letter-spacing:.08em;color:#555B66}
+h1{margin:0 0 14px;font-size:clamp(28px,7vw,52px);line-height:1.1;letter-spacing:-0.03em;font-weight:800}
+.lead{margin:0 0 22px;font-size:15px;line-height:1.6;color:#555B66;max-width:480px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero-img{flex:1 1 240px;display:flex;justify-content:center}
+.hshot{height:min(560px,120vw);width:auto;max-width:100%;border-radius:26px;border:1px solid #D5D8DE;box-shadow:0 24px 50px rgba(0,0,0,.18);display:block}
+
+/* screenshots */
+.shots-section{padding:8px 0 48px}
+h2{margin:0 0 16px;font-size:clamp(22px,5vw,32px);letter-spacing:-0.02em;font-weight:800}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 16px;max-width:1040px;margin:0 auto;-webkit-overflow-scrolling:touch}
+.shot{height:520px;width:auto;flex:0 0 auto;border-radius:22px;border:1px solid #D5D8DE;scroll-snap-align:center;display:block}
+
+/* features */
+#features{padding-top:8px;padding-bottom:56px}
+#features h2{margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #E3E5EA;border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:15px}
+.card p{margin:0;line-height:1.55;color:#555B66;font-size:13px}
+
+/* download */
+#download{background:#0B0B0C;color:#fff;padding:52px 16px}
+.dl{max-width:560px;margin:0 auto;text-align:center}
+.dl img{width:56px;height:56px;border-radius:16px;margin-bottom:16px}
+.dl h2{margin:0 0 10px;font-size:clamp(24px,6vw,36px)}
+.dl p{margin:0 0 22px;font-size:14px;line-height:1.6;color:#A8ADB7}
+.dl .big{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:14px;background:#F5F5F5;color:#0B0B0C;font-weight:700;font-size:15px}
+.dl .ver{margin:16px 0 0;font-size:12px}
+
+footer{padding-top:24px;padding-bottom:24px;color:#555B66;font-size:12px}
+
+/* responsive */
+@media (max-width:640px){
+  .hero{gap:24px;padding-bottom:36px}
+  .actions .btn,.actions .btn2{flex:1 1 100%}
+  .shot{height:min(420px,95vw)}
+  .shots-section{padding-bottom:36px}
+  #features{padding-bottom:40px}
+  #download{padding:40px 16px}
+  .dl .big{width:100%}
+}
+@media (min-width:641px) and (max-width:900px){
+  .shot{height:460px}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="brand"><img src="imgs/logo.png" alt="Keshav Notes logo"><span>Keshav Notes</span></div>
+  <a class="btn2" href="#download">Download</a>
+</header>
+
+<section class="wrap hero">
+  <div class="hero-text">
+    <p class="eyebrow">NOTES FOR LECTURES AND TALKS</p>
+    <h1>Capture every lecture. Keep the key line.</h1>
+    <p class="lead">Write structured notes, record your voice, attach YouTube links or upload MP3s. Export to PDF and back up with encryption.</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/Sujx1309/KN/blob/main/src/KeshavNotes.apk">Download APK · 7.2 MB</a>
+      <a class="btn2" href="#features">See features</a>
+    </div>
+  </div>
+  <div class="hero-img"><img class="hshot" src="imgs/screenshot1.png" alt="Keshav Notes new note screen"></div>
+</section>
+
+<section class="shots-section">
+  <h2 class="wrap">See the app</h2>
+  <div class="shots">
+    <img class="shot" src="imgs/screenshot1.png" alt="New note screen" loading="lazy">
+    <img class="shot" src="imgs/screenshot2.png" alt="Home screen in dark mode" loading="lazy">
+    <img class="shot" src="imgs/screenshot3.png" alt="Backup and PDF screen" loading="lazy">
+    <img class="shot" src="imgs/screenshot4.png" alt="Home screen in light mode" loading="lazy">
+  </div>
+</section>
+
+<section id="features" class="wrap">
+  <h2>Everything a lecture needs</h2>
+  <div class="grid">
+    <div class="card"><h3>Record voice</h3><p>Record the lecture while you write and keep the audio with the note.</p></div>
+    <div class="card"><h3>YouTube links</h3><p>Attach a YouTube link to a note, or to any single point.</p></div>
+    <div class="card"><h3>MP3 upload</h3><p>Upload an MP3 recording and keep it next to your points.</p></div>
+    <div class="card"><h3>Structured notes</h3><p>Title, speaker and topic keep every lecture easy to find.</p></div>
+    <div class="card"><h3>Points and sub-points</h3><p>Break a talk into main points with sub-points under each.</p></div>
+    <div class="card"><h3>Key line</h3><p>End with a one-liner summary so revision takes seconds.</p></div>
+    <div class="card"><h3>Folders and tags</h3><p>Sort notes into folders, add tags and search instantly.</p></div>
+    <div class="card"><h3>Encrypted backup</h3><p>Export .kn backups and restore by merging or replacing.</p></div>
+    <div class="card"><h3>PDF and dark mode</h3><p>Turn notes into PDFs and switch between light and dark.</p></div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="dl">
+    <img src="imgs/logo.png" alt="">
+    <h2>Download Keshav Notes</h2>
+    <p>Install it on your phone and start your first note in under a minute.</p>
+    <a class="big" href="https://github.com/Sujx1309/KN/blob/main/src/KeshavNotes.apk">Download for Android</a>
+    <p class="ver">Version 1.0 · 7.2 MB</p>
+  </div>
+</section>
+
+<footer class="wrap">© Keshav Notes</footer>
+
+</body>
+</html>
